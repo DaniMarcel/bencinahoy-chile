@@ -1,0 +1,243 @@
+.hero {
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  padding: var(--space-8) 0 var(--space-6);
+}
+
+.heroTop {
+  max-width: 860px;
+}
+
+.kicker {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--color-cobalt);
+  margin-bottom: var(--space-2);
+}
+
+.searchRow {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-bottom: var(--space-6);
+}
+
+.quickLinks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.75rem;
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+.quickLinks a {
+  font-weight: 600;
+  color: var(--color-asphalt);
+  padding: 0.18rem 0.5rem;
+  background: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+}
+
+.quickLinks a:hover {
+  border-color: var(--color-cobalt);
+  color: var(--color-cobalt);
+  text-decoration: none;
+}
+
+.kpiGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+  gap: var(--space-3);
+}
+
+.kpiCard {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: var(--space-4);
+  background: var(--color-ivory);
+  border: 1px solid var(--color-border);
+  border-top: 3px solid var(--color-asphalt);
+  border-radius: var(--radius-md);
+  color: var(--color-text);
+  text-decoration: none;
+  transition: border-color 0.14s ease, transform 0.14s ease;
+}
+
+.kpiCard:hover {
+  border-top-color: var(--color-cobalt);
+  border-color: var(--color-cobalt);
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+.kpiHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.kpiFuel {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--text-sm);
+  color: var(--color-asphalt);
+}
+
+.kpiUnit {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+.kpiAvg {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  font-size: var(--text-2xl);
+  color: var(--color-asphalt);
+  letter-spacing: -0.02em;
+}
+
+.kpiFoot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: var(--text-xs);
+}
+
+.kpiMin {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  color: var(--color-emerald-dark);
+}
+
+.kpiStations {
+  color: var(--color-text-muted);
+}
+
+.kpiCheapestLoc {
+  font-size: 0.72rem;
+  color: var(--color-text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.badgeWrap {
+  margin-top: var(--space-5);
+}
+
+.regionLink {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--color-asphalt);
+}
+
+.regionLink:hover {
+  color: var(--color-cobalt);
+}
+
+.regionMeta {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+.deltaGood {
+  font-weight: 700;
+  color: var(--color-emerald-dark);
+}
+
+.deltaHigh {
+  font-weight: 600;
+  color: var(--color-crimson);
+}
+
+.deltaNeutral {
+  color: var(--color-text-secondary);
+}
+
+.spotlightGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-5);
+}
+
+@media (min-width: 820px) {
+  .spotlightGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.spotlightCard {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  box-shadow: var(--shadow-sm);
+}
+
+.spotlightCard h2 {
+  margin: 0;
+}
+
+.spotlightCard p {
+  margin: 0;
+  color: var(--color-text-secondary);
+  font-size: var(--text-sm);
+}
+
+.spotlightBrands {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.brandChip {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  padding: 0.22rem 0.55rem;
+  background: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  color: var(--color-asphalt);
+}
+
+.brandChip:hover {
+  border-color: var(--color-cobalt);
+  color: var(--color-cobalt);
+  text-decoration: none;
+}
+
+.spotlightActions {
+  margin-top: auto;
+  padding-top: var(--space-2);
+}
+
+.guideGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-5);
+  margin-top: var(--space-4);
+}
+
+@media (min-width: 820px) {
+  .guideGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.guideGrid p {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  margin: 0;
+}
